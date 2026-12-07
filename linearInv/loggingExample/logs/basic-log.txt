@@ -1,0 +1,41 @@
+[2022-10-13 17:07:08.013] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 17:07:33.001] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 17:10:25.997] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 17:10:25.997] [basic_logger] [error] Some error message with arg: 1
+[2022-10-13 17:10:25.997] [basic_logger] [warning] Easy padding in numbers like 00000012
+[2022-10-13 17:10:25.997] [basic_logger] [critical] Support for int: 42;  hex: 2a;  oct: 52; bin: 101010
+[2022-10-13 17:10:25.997] [basic_logger] [info] Support for floats 1.23
+[2022-10-13 17:13:45.782] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 17:13:45.782] [basic_logger] [error] Some error message with arg: 1
+[2022-10-13 17:13:45.782] [basic_logger] [warning] Easy padding in numbers like 00000012
+[2022-10-13 17:13:45.782] [basic_logger] [critical] Support for int: 42;  hex: 2a;  oct: 52; bin: 101010
+[2022-10-13 17:13:45.782] [basic_logger] [info] Support for floats 1.23
+[2022-10-13 17:15:50.401] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 17:15:50.401] [basic_logger] [error] Some error message with arg: 1
+[2022-10-13 17:15:50.401] [basic_logger] [warning] Easy padding in numbers like 00000012
+[2022-10-13 17:15:50.401] [basic_logger] [critical] Support for int: 42;  hex: 2a;  oct: 52; bin: 101010
+[2022-10-13 17:15:50.401] [basic_logger] [info] Support for floats 1.23
+[2022-10-13 23:12:45.182] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 23:12:45.182] [basic_logger] [error] Some error message with arg: 1
+[2022-10-13 23:12:45.182] [basic_logger] [warning] Easy padding in numbers like 00000012
+[2022-10-13 23:12:45.182] [basic_logger] [critical] Support for int: 42;  hex: 2a;  oct: 52; bin: 101010
+[2022-10-13 23:12:45.182] [basic_logger] [info] Support for floats 1.23
+[2022-10-13 23:12:45.182] [basic_logger] [warning] Easy padding in numbers like 00000012,xxx 234.20
+[2022-10-13 23:33:16.184] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 23:33:16.184] [basic_logger] [error] Some error message with arg: 1
+[2022-10-13 23:33:16.184] [basic_logger] [warning] Easy padding in numbers like 00000012
+[2022-10-13 23:33:16.184] [basic_logger] [critical] Support for int: 42;  hex: 2a;  oct: 52; bin: 101010
+[2022-10-13 23:33:16.184] [basic_logger] [info] Support for floats 1.23
+[2022-10-13 23:33:16.184] [basic_logger] [warning] Easy padding in numbers like 00000012,xxx 234.20
+[2022-10-13 23:48:42.185] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 23:48:42.185] [basic_logger] [error] Some error message with arg: 1
+[2022-10-13 23:48:42.185] [basic_logger] [warning] Easy padding in numbers like 00000012
+[2022-10-13 23:48:42.185] [basic_logger] [critical] Support for int: 42;  hex: 2a;  oct: 52; bin: 101010
+[2022-10-13 23:48:42.185] [basic_logger] [info] Support for floats 1.23
+[2022-10-13 23:48:42.185] [basic_logger] [warning] Easy padding in numbers like 00000012,xxx 234.20
+[2022-10-13 23:49:17.150] [basic_logger] [info] Welcome to spdlog!
+[2022-10-13 23:49:17.150] [basic_logger] [error] Some error message with arg: 1
+[2022-10-13 23:49:17.150] [basic_logger] [warning] Easy padding in numbers like 00000012
+[2022-10-13 23:49:17.150] [basic_logger] [critical] Support for int: 42;  hex: 2a;  oct: 52; bin: 101010
+[2022-10-13 23:49:17.150] [basic_logger] [info] Support for floats 1.23
+[2022-10-13 23:49:17.150] [basic_logger] [warning] Easy padding in numbers like 00000012,xxx 234.20
